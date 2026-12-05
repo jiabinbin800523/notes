@@ -1,0 +1,5 @@
+extends: default
+configuration:
+  pageTitle: 贾彬的笔记
+  pageDescription: 神经外科主任医师贾彬的个人知识库
+  baseUrl: jiabinbin800523.github.io/notes
